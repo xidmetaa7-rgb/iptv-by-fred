@@ -27,7 +27,7 @@ BETA_GROUP_NAME = "Novie kanali BETA (VPN ,GEO BLOCK)"
 BETA_KEYWORDS = ["vpn", "test"]
 
 # Группа с твоими каналами, которую скрипт НЕ удаляет
-KEEP_GROUPS = ["Azerbaijan"]
+KEEP_GROUPS = ["Azerbaijan", "Turkey"]
 
 def get_group_title(extinf_line: str) -> str:
     """Извлекает значение group-title="..." из строки #EXTINF"""
