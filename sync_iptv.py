@@ -7,6 +7,9 @@ SOURCE_URL = "https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u"
 # Твой итоговый файл в репозитории
 OUTPUT_FILE = "IPTV by Farid Sadikh.m3u"
 
+# Ссылка на телепрограмму (EPG) — можно указать несколько через запятую
+EPG_URL = "https://iptvx.one/epg/epg.xml.gz,https://www.open-epg.com/files/azerbaijan.xml,https://www.open-epg.com/files/turkey1.xml"
+
 # Группы, которые НЕ удаляются и ВСЕГДА ставятся В САМЫЙ ВЕРХ (в этом порядке)
 KEEP_GROUPS = ["Azerbaijan", "Turkey"]
 
@@ -85,7 +88,6 @@ def get_existing_kept_channels():
                 grouped[grp].append((extinf, line))
             extinf = None
 
-    # Склеиваем строго в порядке KEEP_GROUPS
     result = []
     for g in KEEP_GROUPS:
         result.extend(grouped[g])
@@ -106,7 +108,8 @@ def main():
         print(f"Ошибка загрузки источника: {e}")
         return
 
-    output = ["#EXTM3U"]
+    # Добавляем ссылку на телепрограмму (EPG) в шапку M3U
+    output = [f'#EXTM3U url-tvg="{EPG_URL}"']
     seen_urls = set()
 
     # 3. СНАЧАЛА записываем в верх плейлиста Azerbaijan и Turkey
