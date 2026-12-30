@@ -110,96 +110,58 @@ http://5.188.221.43:8080/play/tv3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXT-X-DASH-CONTENT-TYPE:application/dash+xml
 http://5.188.221.43:8080/play/Pyatnica
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
-http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",ЗЖ
-http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 tvg-id="rybalka" tvg-logo="https://iptvx.one/picons/rybalka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
-http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 tvg-id="zdorovyj-obraz-zhizni" tvg-logo="https://iptvx.one/picons/zdorovoe-tv.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",ЗЖ
-http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 tvg-id="motorvision-tv" tvg-logo="https://iptvx.one/picons/motorvision-tv.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
-#EXTINF:-1 tvg-id="doctor" tvg-logo="https://iptvx.one/picons/doctor.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-http://185.46.16.239:8000/Doktor
-#EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://iptvx.one/picons/zhivaya-planeta.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 tvg-id="nauka" tvg-logo="https://iptvx.one/picons/nauka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
-http://185.46.16.239:8000/Nauka_2.0
-#EXTINF:-1 tvg-id="animal-planet" tvg-logo="https://iptvx.one/picons/animal-planet.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Animal Planet
-https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Discovery
-https://stream8.cinerama.uz/1039/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="priklyucheniya" tvg-logo="https://iptvx.one/picons/priklyucheniya.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Приключения
-https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="pervyy-kosmicheskiy" tvg-logo="https://iptvx.one/picons/pervyy-kosmicheskiy.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Первый Космический
-https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ohotnik-i-rybolov" tvg-logo="https://iptvx.one/picons/ohotnik-i-rybolov.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Охотник и Рыболов HD
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ohota-i-rybalka" tvg-logo="https://iptvx.one/picons/ohota-i-rybalka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Охота и Рыбалка
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="nauka" tvg-logo="https://iptvx.one/picons/nauka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
-https://stream8.cinerama.uz/1248/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя Планета
-https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="dikiy" tvg-logo="https://iptvx.one/picons/dikiy.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая Природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="tochka-otryva" tvg-logo="https://iptvx.one/picons/tochka-otryva.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Глазами Туриста
-https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="voprosy-otvety" tvg-logo="https://iptvx.one/picons/voprosy-otvety.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Вопросы и Ответы
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="v-mire-zhivotnyx-hd" tvg-logo="https://iptvx.one/picons/v-mire-zhivotnyx.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",В Мире Животных
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat Nature
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="viasat-explore" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat Explore
-https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",NAT GEO WILD
-https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://iptvx.one/picons/national-geographic.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",National Geographic
-https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="insight-tv-hd" tvg-logo="https://iptvx.one/picons/insight-tv-hd.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Insight TV HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="tochka" tvg-logo="https://iptvx.one/picons/tochka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Точка
-https://stream8.cinerama.uz/1222/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://iptvx.one/picons/zhivaya-planeta.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая Планета
-https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Усадьба
-https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="tochka-otryva" tvg-logo="https://iptvx.one/picons/tochka-otryva.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Точка Отрыва
-https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zoopark" tvg-logo="https://iptvx.one/picons/zoopark.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Зоопарк
-https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zdorovoe-tv" tvg-logo="https://iptvx.one/picons/zdorovoe-tv.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Здоровое ТВ
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zhivi" tvg-logo="https://iptvx.one/picons/zhivi.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живи Активно HD
-https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zhivi" tvg-logo="https://iptvx.one/picons/zhivi.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живи
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="drive" tvg-logo="https://iptvx.one/picons/drive.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Драйв
-https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="doctor" tvg-logo="https://iptvx.one/picons/doctor.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="auto-plus" tvg-logo="https://iptvx.one/picons/auto-plus.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Авто Плюс
-https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="auto24" tvg-logo="https://iptvx.one/picons/auto24.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Авто 24
-https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://iptvx.one/picons/zagorodny.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",ЗАГОРОДНЫЙ
-https://stream8.cinerama.uz/1410/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="nauka" tvg-logo="https://iptvx.one/picons/nauka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
-http://178.134.1.158:8081/nauka/index.m3u8?token=tva.in.ua
-#EXTINF:-1 tvg-id="rtg-hd" tvg-logo="https://iptvx.one/picons/rtg-hd.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
-http://178.124.153.123:44400/rtg
-#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1 tvg-id="nauka" tvg-logo="https://iptvx.one/picons/nauka.png" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
-http://vod.tuva.ru/nauka2/index.m3u8
-Вот обновленный плейлист M3U со всеми каналами, для которых я смог найти или подобрать логотипы. Для некоторых каналов логотипы не найдены, поэтому они оставлены без `tvg-logo`.
-```plaintext
+
+#EXTM3U
+#EXTINF:-1 tvg-id="Da Vinci" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Da%20Vinci%20Kids%20PL.png",Da Vinci
+https://live.uspeh.my/8088/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="English Class HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/English%20Club%20TV%20HD%20Orig.png",English Class HD
+https://live.uspeh.my/8208/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="GoldLine Civilizations HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/9500.png",GoldLine Civilizations HD
+https://live.uspeh.my/9500/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Усадьба" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20orig.png",Усадьба
+https://live.uspeh.my/8017/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="ЕДА" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B4%D0%B0.png",ЕДА
+https://live.uspeh.my/8140/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Travel+Adventure HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Travel+Adventure%20HD%20orig.png",Travel+Adventure HD
+https://live.uspeh.my/8170/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Animal Planet" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Animal%20Planet%20HD.png",Animal Planet
+https://live.uspeh.my/8075/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Animal Planet HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Animal%20Planet%20HD%20DE.png",Animal Planet HD
+https://live.uspeh.my/8167/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Дикая охота HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%B8%D0%BA%D0%B0%D1%8F%20%D0%BE%D1%85%D0%BE%D1%82%D0%B0%20HD%20orig.png",Дикая охота HD
+https://live.uspeh.my/9206/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Охота и Рыбалка" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%B0%20%D0%B8%20%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%20orig.png",Охота и Рыбалка
+https://live.uspeh.my/8065/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%D0%B8%20%D0%A0%D1%8B%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%20HD%20orig.png",Охотник и рыболов HD
+https://live.uspeh.my/8183/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Авто Плюс" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%90%D0%B2%D1%82%D0%BE%20%D0%9F%D0%BB%D1%8E%D1%81%20orig.png",Авто Плюс
+https://live.uspeh.my/8095/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Наука" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%83%D0%BA%D0%B0%20HD%20orig.png",Наука
+https://live.uspeh.my/8104/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Океан HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/OCEAN-TV.png",Океан HD
+https://live.uspeh.my/8069/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Discovery Channel" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/DISCOVERY%20CHANNEL%20HD%20IL.png",Discovery Channel
+https://live.uspeh.my/8076/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Discovery Channel HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Canal%20Discovery%20HD%20PL.png",Discovery Channel HD
+https://live.uspeh.my/8180/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Investigation Discovery" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Investigation%20Discovery%20HD%20orig.png",Investigation Discovery
+https://live.uspeh.my/8074/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="National Geographic" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/National%20Geographic%20HD%2050.png",National Geographic
+https://live.uspeh.my/8080/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="National Geographic HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/[magenta]%20National%20Geographic.png",National Geographic HD
+https://live.uspeh.my/8176/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="National Geographic Wild" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/NAT%20GEO%20WILD%20IL.png",National Geographic Wild
+https://live.uspeh.my/8079/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="National Geographic Wild HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/Nat%20Geo%20Wild%20HD%20RO.png",National Geographic Wild HD
+https://live.uspeh.my/8188/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Совершенно Секретно" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%20%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%20orig.png",Совершенно Секретно
+https://live.uspeh.my/8073/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="History International" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/History%20Channel%20HD%20TR.png",History International
+https://live.uspeh.my/8356/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="History 2 HD" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/HISTORY%202%20HD%20SE.png",History 2 HD
+https://live.uspeh.my/9226/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Доктор" group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ" tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20orig.png",Доктор
+https://live.uspeh.my/8214/video.m3u8?token=CnzFfhGywnYLtwQr
 
 
 
