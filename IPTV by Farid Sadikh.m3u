@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz,https://www.open-epg.com/files/azerbaijan.xml,https://www.open-epg.com/files/turkey1.xml"
 #EXTINF:-1 group-title="Azerbaijan",AZ TV
 https://operativmm.az/tvs/az/stream9/stream.m3u8
 #EXTINF:-1 group-title="Azerbaijan",AZAD TV
