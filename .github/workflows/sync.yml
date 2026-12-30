@@ -2,8 +2,8 @@ name: Auto-update IPTV by Farid Sadikh
 
 on:
   schedule:
-    - cron: "0 * * * *"   # Запуск каждый час
-  workflow_dispatch:      # Ручной запуск по кнопке
+    - cron: "*/30 * * * *"   # Запуск каждые 30 минут
+  workflow_dispatch:         # Ручной запуск по кнопке
 
 permissions:
   contents: write
@@ -31,5 +31,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "IPTV by Farid Sadikh.m3u"
-          git diff --staged --quiet || git commit -m "Hourly update: IPTV by Farid Sadikh.m3u"
+          git diff --staged --quiet || git commit -m "Auto update (30m): IPTV by Farid Sadikh.m3u"
           git push
