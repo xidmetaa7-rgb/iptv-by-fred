@@ -2,9 +2,8 @@ name: Auto-update IPTV by Farid Sadikh
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # Запуск каждые 30 минут
-  workflow_dispatch:         # Ручной запуск по кнопке
-
+    - cron: "13,43 * * * *"   
+  workflow_dispatch:        
 permissions:
   contents: write
 
