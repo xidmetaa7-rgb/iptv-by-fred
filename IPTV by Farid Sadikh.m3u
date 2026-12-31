@@ -2405,3 +2405,7 @@ https://kgtv.online/live/1vbl08oct2/index.m3u8
 https://kgtv.online/live/4y8tli9oj3/master.m3u8
 #EXTINF:-1 group-title="Novie kanali BETA (VPN ,GEO BLOCK)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
 https://kgtv.online/live/c7rd14cojp/master.m3u8
+# BEGIN CANLITV ARB TV
+#EXTINF:-1 group-title="Azerbaijan",ARB TV
+https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=65d05519d68f79bc0f99df505f0124f4
+# END CANLITV ARB TV
