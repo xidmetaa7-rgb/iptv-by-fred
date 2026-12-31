@@ -50,6 +50,14 @@ def find_stream():
         return best
 
 
+def is_arb(name):
+    """ARB, ARB TV, AZ: Arb TV HD, ARB TV (720p). Но не ARB 24 / ARB Güneş."""
+    name = re.sub(r"\(.*?\)|\[.*?\]", " ", name.casefold())
+    name = re.sub(r"^\s*az\s*[:|\-]", " ", name)
+    words = [w for w in re.findall(r"\w+", name) if w not in ("hd", "fhd", "sd", "az", "tv")]
+    return words == ["arb"]
+
+
 def update_playlist(text, url, referer):
     """Меняет только блок канала ARB TV, остальное не трогает."""
     lines = text.splitlines()
@@ -58,21 +66,22 @@ def update_playlist(text, url, referer):
     for i, line in enumerate(lines):
         if not line.startswith("#EXTINF"):
             continue
-        name = line.rsplit(",", 1)[-1].strip()
-        name = re.sub(r"\s+(HD|FHD|SD)$", "", name, flags=re.I)
-        if name.casefold() != CHANNEL.casefold():
+        if not is_arb(line.rsplit(",", 1)[-1]):
             continue
+        print("канал в плейлисте:", line)
         j = i + 1
         while j < len(lines) and (not lines[j].strip() or lines[j].startswith("#")) \
                 and not lines[j].startswith("#EXTINF"):
             j += 1
         if j < len(lines) and not lines[j].startswith("#"):
+            print("старая ссылка:", lines[j])
             keep = [x for x in lines[i + 1:j] if not x.startswith("#EXTVLCOPT:http-referrer")]
             lines[i + 1:j + 1] = keep + block
         else:
             lines[i + 1:i + 1] = block
         break
     else:
+        print("ARB TV не найден, добавляю в конец")
         lines = lines or ["#EXTM3U"]
         lines += [f"#EXTINF:-1,{CHANNEL}"] + block
 
@@ -85,7 +94,7 @@ def main():
         sys.exit("Поток не найден, плейлист не изменён")
     old = PLAYLIST.read_text(encoding="utf-8-sig") if PLAYLIST.exists() else "#EXTM3U\n"
     PLAYLIST.write_text(update_playlist(old, *stream), encoding="utf-8")
-    print("ARB TV обновлён:", stream[0])
+    print("новая ссылка:", stream[0])
 
 
 if __name__ == "__main__":
