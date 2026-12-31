@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz,https://www.open-epg.com/files/azerbaijan.xml,https://www.open-epg.com/files/turkey1.xml"
 #EXTINF:-1 group-title="Azerbaijan",AZ TV
 https://operativmm.az/tvs/az/stream9/stream.m3u8
@@ -35,8 +36,6 @@ https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 https://live.eltv.az/live/eltv/playlist.m3u8
 #EXTINF:-1 group-title="Azerbaijan",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 group-title="Azerbaijan",ARB TV
-https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=5165fccda98fa85aae8436b679a08ec4
 #EXTINF:-1 tvg-id="360.HD.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Turkey",360 (1080p)
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="Turkey",A2TV (1080p)
@@ -2407,3 +2406,7 @@ https://kgtv.online/live/1vbl08oct2/index.m3u8
 https://kgtv.online/live/4y8tli9oj3/master.m3u8
 #EXTINF:-1 group-title="Novie kanali BETA (VPN ,GEO BLOCK)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
 https://kgtv.online/live/c7rd14cojp/master.m3u8
+# BEGIN CANLITV ARB TV
+#EXTINF:-1 group-title="Azerbaijan",ARB TV
+https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=189150b2842bddf0e129501216aa6259
+# END CANLITV ARB TV
