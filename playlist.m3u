@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:-1,ARB TV
+#EXTVLCOPT:http-referrer=https://www.canlitv.diy/
+https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=4cc84096991ffbfcdc3c4c9f305e0b8c
