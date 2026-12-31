@@ -5,7 +5,7 @@ https://operativmm.az/tvs/az/stream9/stream.m3u8
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 group-title="Azerbaijan",Xezer TV
 https://operativmm.az/tvs/xezer/stream/stream.m3u8
-#EXTINF:-1 group-title="Azerbaijan",ARB
+#EXTINF:-1 group-title="Azerbaijan",ARB TV
 https://tr.canlitv.watch/api/bot/gia?action=m3u8&cookie=UEhQU0VTU0lEPTVjMjA4ZWZmZDY1ZTE3Mzc0NTEzODAxYTNkNjAxZjI3&stream=aHR0cHM6Ly9ib3p6dHYuY29tL2R2cmZsMDUvYXplci1hcmIvdHJhY2tzLXYxYTEvbW9uby5tM3U4&ext=.m3u8
 #EXTINF:-1 group-title="Azerbaijan",ARB 24 (CanliTV)
 https://tr.canlitv.watch/api/bot/gia?action=m3u8&cookie=UEhQU0VTU0lEPTEzMDhlZDZhODRmYTljZTkyNmE3ODI2MTRmNmRjZTBk&stream=aHR0cHM6Ly9ib3p6dHYuY29tL2R2cmZsMDUvYXplci1hcmIyNC90cmFja3MtdjFhMS9tb25vLm0zdTg=&ext=.m3u8
