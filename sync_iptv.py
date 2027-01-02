@@ -11,7 +11,7 @@ OUTPUT_FILE = "IPTV by Farid Sadikh.m3u"
 EPG_URL = "https://iptvx.one/epg/epg.xml.gz,https://www.open-epg.com/files/azerbaijan.xml,https://www.open-epg.com/files/turkey1.xml"
 
 # Группы, которые НЕ удаляются и ВСЕГДА ставятся В САМЫЙ ВЕРХ (в этом порядке)
-KEEP_GROUPS = ["Azerbaijan", "Turkey","4K KINO ZAL(VPN)]
+KEEP_GROUPS = ["Azerbaijan", "Turkey","4K KINO ZAL(VPN)"]
 
 # Группы, которые мы забираем из источника целиком
 ALLOWED_GROUPS = [
